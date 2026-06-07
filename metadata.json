@@ -1,0 +1,8 @@
+{
+  "name": "開運！デジタルおみくじ",
+  "description": "今日の運勢を占う、美しくアニメーションするおみくじアプリです。伝統的なデザインに現代的なエッセンスを加えました。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
